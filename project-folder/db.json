@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": "9289",
+      "name": "Mango",
+      "price": "450",
+      "imageUrl": "1.JPG",
+      "quantity": "30",
+      "detail": "this is mango"
+    },
+    {
+      "id": "152d",
+      "name": "berry",
+      "price": "345",
+      "imageUrl": "fakeimage",
+      "quantity": "40",
+      "detail": "this is berry"
+    }
+  ]
+}
